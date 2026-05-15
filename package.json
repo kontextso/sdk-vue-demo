@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@kontextso/sdk-vue": "^4.0.0",
+    "@kontextso/sdk-vue": "^4.0.1",
     "vue": "^3.5.34"
   },
   "devDependencies": {
